@@ -8,7 +8,7 @@ from sklearn.ensemble import RandomForestRegressor
 
 st.title("house price prediction")
 
-dataset = pd.read_csv("Housing.csv")
+dataset = pd.read_csv("First ML Project/Housing.csv")
 df = pd.DataFrame(dataset)
 
 x = df.iloc[:,:-1]
@@ -42,5 +42,6 @@ if st.button("Predict Price"):
     user_input_scaled = ss.transform(user_input)
     b = dtr.predict(user_input_scaled)
     st.write("Predicted price according to your input:", b)
+
 
 
